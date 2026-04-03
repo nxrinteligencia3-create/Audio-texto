@@ -1,0 +1,34 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.caixa-texto {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 150px;
+    border: 1px solid #ccc;
+    text-align: left;
+    word-wrap: break-word;
+}
