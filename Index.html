@@ -1,19 +1,28 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Transcrita Áudio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transcritor de Áudio PT-BR</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Transcritor de Áudio</h1>
-        <button id="btn-gravar">Iniciar Gravação</button>
-        <div id="texto-transcrito" class="caixa-texto">
-            O texto aparecerá aqui...
-        </div>
+  <main class="container">
+    <h1>Transcritor de Áudio</h1>
+    <button id="selectBtn" class="btn">Selecionar Áudio</button>
+    <input type="file" id="audioInput" accept="audio/*" hidden>
+    
+    <div id="progressContainer" class="progress hidden">
+      <div id="progressBar" class="progress-fill"></div>
+      <span id="progressText">Aguardando arquivo...</span>
     </div>
-    <script src="script.js"></script>
+
+    <div id="outputContainer" class="output hidden">
+      <h2>Transcrição</h2>
+      <pre id="transcriptionText"></pre>
+      <button id="copyBtn" class="btn secondary">Copiar Transcrição</button>
+    </div>
+  </main>
+  <script type="module" src="script.js"></script>
 </body>
 </html>
